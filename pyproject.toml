@@ -1,0 +1,26 @@
+[project]
+name = "complete-agentic-ai-course-in-10-hours"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ramkrishan Sahu", email = "[EMAIL_ADDRESS]" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.4",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.7",
+    "langchain-openrouter>=0.3.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+complete-agentic-ai-course-in-10-hours = "complete_agentic_ai_course_in_10_hours:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
