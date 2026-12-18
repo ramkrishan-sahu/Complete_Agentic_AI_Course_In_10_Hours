@@ -1,3 +1,7 @@
+## 
+ipykernel
+
+## langchain requirements
 langchain
 langchain_community
 langchain-openrouter
@@ -6,3 +10,8 @@ langchain-groq
 python-dotenv
 langchain-google-genai
 ipykernel
+
+## langgraph requirements
+langgraph
+langchain
+langsmith
