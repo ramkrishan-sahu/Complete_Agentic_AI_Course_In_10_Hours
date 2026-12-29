@@ -4,12 +4,14 @@ ipykernel
 ## langchain requirements
 langchain
 langchain_community
+langchain_huggingface
 langchain-openrouter
 langchain-openai
 langchain-groq
 python-dotenv
 langchain-google-genai
 ipykernel
+sentence-transformers
 
 ## langgraph requirements
 langgraph
